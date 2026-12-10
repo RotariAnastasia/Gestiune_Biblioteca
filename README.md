@@ -40,7 +40,8 @@ Fișierele exportate din Figma sunt păstrate în directorul `prototype/`:
 ## Diagrama UML Use Case
 Diagrama de mai jos prezintă actorii (**Utilizator** și **Bibliotecar**) și cazurile de utilizare delimitate în sistemul „Gestionarea unei biblioteci” (fișier sursă draw.io și imagine în `diagrams/`):
 
-![Diagrama UML Use Case](diagrams/case_use_diagra.png)
+<img width="361" height="510" alt="case_use_diagra" src="https://github.com/user-attachments/assets/29d87d4e-17ab-4087-abd9-1040497b6312" />
+
 
 * **Utilizator:** vizualizare cărți împrumutate, căutare și filtrare cărți, vizualizare catalog și statistici.
 * **Bibliotecar:** căutare și filtrare cărți, înregistrare carte nouă, vizualizare catalog și statistici, înregistrare împrumut nou, înregistrare retur carte, vizualizare și gestionare cititori.
